@@ -3,7 +3,7 @@
     "##2": "OpenJDK 21 inlined as a 5th url/hash so `scoop install wheels-be` works",
     "##3": "from a fresh shell with no prerequisite buckets. Hashes for wheels-module",
     "##4": "and wheels-core are kept current by .github/workflows/autoupdate.yml. Hashes for wheels-docs are kept current by the same workflow.",
-    "version": "4.2.2-snapshot.3250",
+    "version": "4.2.2-snapshot.3251",
     "description": "Wheels CFML MVC framework - bleeding-edge channel (develop snapshots).",
     "homepage": "https://wheels.dev",
     "license": "Apache-2.0",
@@ -17,20 +17,20 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/wheels-dev/wheels-snapshots/releases/download/v4.2.2-snapshot.3250/wheels-module-4.2.2-snapshot.3250.zip",
-                "https://github.com/wheels-dev/wheels-snapshots/releases/download/v4.2.2-snapshot.3250/wheels-core-4.2.2-snapshot.3250.zip",
+                "https://github.com/wheels-dev/wheels-snapshots/releases/download/v4.2.2-snapshot.3251/wheels-module-4.2.2-snapshot.3251.zip",
+                "https://github.com/wheels-dev/wheels-snapshots/releases/download/v4.2.2-snapshot.3251/wheels-core-4.2.2-snapshot.3251.zip",
                 "https://github.com/wheels-dev/LuCLI/releases/download/v0.6.2.4/lucli-0.6.2.4.jar#/lucli.jar",
                 "https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/3.49.1.0/sqlite-jdbc-3.49.1.0.jar",
                 "https://download.java.net/java/GA/jdk21.0.2/f2283984656d49d69e91c558476027ac/13/GPL/openjdk-21.0.2_windows-x64_bin.zip",
-                "https://github.com/wheels-dev/wheels-snapshots/releases/download/v4.2.2-snapshot.3250/wheels-docs-4.2.2-snapshot.3250.zip"
+                "https://github.com/wheels-dev/wheels-snapshots/releases/download/v4.2.2-snapshot.3251/wheels-docs-4.2.2-snapshot.3251.zip"
             ],
             "hash": [
-                "sha512:a9685187653af5433cccb26bddb4eedbf6a8094150fc0c38e003f03e772978b9a8b764c78c19925993a6554b8d1f7779c5139a6d6040b2701076aa059c81d98b",
-                "sha512:6ad3909f70e579c55618100905427c67d0d0111dd4144b9ceaaee9feb67c6330f20e2eb7e01ef1e4665d0d7f9c708f1b0448c12f76ea3dd5c811d70c13069e97",
+                "sha512:6bd351f9601e33d1f3b23daf3a0db3c6efc6740ab3d7dad8e1e87fc7c7c7fa524c5c9482ac7db9ac6230cadf9d1c38b89699e1abac3507b4e9ea8720b6f3ec6e",
+                "sha512:947b9d905fc96641231b79b5a4152459267d6d3e395c8b3fce1992908c00691eccd0c5af08b6fdae578390997e0596a88a0689ff0f3d9d771efc28991d180df8",
                 "3515390bb479d1893510dbdca7ea2424430ec2f28665a99604dd8e2ad6e72593",
                 "5c8609d2ca341deb8c6f71778974b5ba4995c7d32d7c7c89d9392a3e72c39291",
                 "b6c17e747ae78cdd6de4d7532b3164b277daee97c007d3eaa2b39cca99882664",
-                "sha512:4bd36dcfb7d3dbcf9ad8bfc52cd406a2a3914ea3021321b41a3f83f3063e894c69554c6d6f36190c3fe749d5c798f9e09201c1d7f15fdfad5cb54f31e5a5eb6c"
+                "sha512:bd9f1c53f23cdf55fcc5d32a29f72c007bbedf6cf13a7e759a355fbcf2fafaf64b223392f75d6ca884ca7119c2c52c73e96947c2c96ae5433da7a68ccc711f89"
             ],
             "extract_dir": [
                 "",
